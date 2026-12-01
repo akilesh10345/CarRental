@@ -1,0 +1,152 @@
+
+
+.home-page {
+    width: 100%;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 380px;
+    padding: 55px;
+    background: linear-gradient(120deg, #111111, #333333);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.hero-tag {
+    color: #c9a44c !important;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 45px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.hero p {
+    color: #cccccc;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.hero > p:not(.hero-tag) { max-width: 560px; line-height: 1.7; }
+
+.featured-section {
+    margin-top: 36px;
+}
+.featured-section > h2 { font-size: 28px; }
+.featured-section > p { color: var(--gray); margin: 6px 0 22px; }
+.featured-section .secondary-btn { display: flex; width: fit-content; margin: 28px auto 0; background: transparent; color: var(--black); border: 1px solid var(--border); }
+
+.hero .btn {
+    width: fit-content;
+    background: #c9a44c;
+    color: #111;
+    padding: 13px 28px;
+    font-weight: 600;
+}
+
+.hero .btn:hover {
+    background: white;
+}
+
+/* Featured Cars */
+
+.featured-section {
+    margin-top: 35px;
+}
+
+.featured-section h2 {
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.featured-cars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.car-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.car-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.car-card-content {
+    padding: 20px;
+}
+
+.car-card-content h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.car-card-content p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.car-price {
+    color: #111;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.car-card .btn {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+}
+
+
+@media (max-width: 992px) {
+    .featured-cars {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 600px) {
+    .featured-cars {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 30px 22px;
+        min-height: 300px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+}

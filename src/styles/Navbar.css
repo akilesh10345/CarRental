@@ -1,0 +1,128 @@
+
+
+.navbar {
+    height: 70px;
+    width: 100%;
+    background: #111111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.brand-icon {
+    width: 38px;
+    height: 38px;
+    background: #c9a44c;
+    color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.navbar-logo h2 {
+    color: white;
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+
+.nav-search {
+    display: flex;
+    align-items: center;
+    background: #292929;
+    border-radius: 7px;
+    padding: 0 12px;
+    width: min(360px, 34vw);
+}
+
+.nav-search input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 11px;
+    width: 100%;
+}
+
+.nav-search input::placeholder {
+    color: #aaa;
+}
+
+/* Navbar Right */
+
+.nav-action {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.icon-button {
+    background: transparent;
+    color: white;
+    border: none;
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+}
+
+.icon-button:hover {
+    color: #c9a44c;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: white;
+    font-size: 14px;
+}
+.profile-avatar { width: 38px; height: 38px; border-radius: 50%; background: #2d2d2d; display: grid; place-items: center; }
+.profile-info { display: flex; flex-direction: column; line-height: 1.25; }
+.profile-info small { color: #aaa; }
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 15px;
+    }
+
+    .nav-brand {
+        font-size: 16px;
+    }
+
+    .nav-search {
+        display: none;
+    }
+
+    .nav-action {
+        gap: 12px;
+    }
+    .profile-info { display: none; }
+}
+
+@media (max-width: 400px) {
+    .nav-brand {
+        font-size: 13px;
+    }
+}
